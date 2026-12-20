@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Tailai Shen"
-description              : "Tailai Shen is a PhD student in Cognitive Science at UC Irvine, also pursuing a Master's in Statistics, working on human-agent interaction in solving multiobjective optimization problems."
+description              : "Working on human-agent interaction in solving multiobjective optimization problems"
 repository               : "tailaishen/tailaishen.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Tailai Shen"
   avatar           : "images/android-chrome-512x512.png"
-  bio              : "PhD Student, UC Irvine"
+  bio              : "Cognitive Science PhD & Statistics MS Student, UC Irvine"
   location         : "Irvine, California, United States"
   employer         :
   pubmed           : 
